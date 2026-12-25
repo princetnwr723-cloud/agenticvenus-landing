@@ -1,5 +1,5 @@
 AgenticVenus LAUNCH landing - Cloudflare package (updated, app-only)
-Original landing as-is. No extra video-proof section added (original me jo hai wahi hai).
+Original landing as-is. Demo video section removed on Prince direction 25 Dec 2026.
 Agent sirf app me hai, web me nahi: har login/signup/marketplace/status/checkout
 button abb /download/ par jata hai. Docs/Venus Dive/Pricing/Terms/Privacy local
 pages hain. Koi purana web-app link nahi bacha.
