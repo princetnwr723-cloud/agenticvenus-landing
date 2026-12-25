@@ -1,6 +1,9 @@
 {
   "name": "broken-cherry-dc5d",
   "compatibility_date": "2025-12-24",
+  "build": {
+    "command": "node decode-assets.mjs"
+  },
   "assets": {
     "directory": ".",
     "html_handling": "auto-trailing-slash",

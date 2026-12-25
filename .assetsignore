@@ -1,0 +1,10 @@
+assets-b64
+decode-assets.mjs
+.assetsignore
+wrangler.jsonc
+README.md
+README-DEPLOY.txt
+**/node_modules
+**/.git
+**/.wrangler
+**/.DS_Store
