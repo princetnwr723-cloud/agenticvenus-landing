@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Choose your plan — AgenticVenus</title><link rel="icon" href="/logo.png">
+<style>body{font-family:system-ui,sans-serif;background:#0a0a0b;color:#fff;margin:0;display:grid;place-items:center;min-height:100vh;padding:24px;box-sizing:border-box}
+.card{max-width:440px;width:100%;background:#17171c;border:1px solid #2a2a33;border-radius:20px;padding:28px}img{width:56px;border-radius:14px}
+input,button{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#101014;color:#fff;margin:7px 0;box-sizing:border-box}
+button{background:#fff;color:#000;font-weight:700;cursor:pointer}.muted{color:#aaa;line-height:1.5}a{color:#7dd3fc}.plan{text-align:left}</style></head>
+<body><main class="card"><img src="/logo.png" alt=""><h1>Choose your plan</h1><p class="muted">Log in first, then buy here. First-time trial: Pro/Plus $1 for 3 days, Max $5 for 3 days, then monthly. Billed monthly. Cancel anytime.
+Your plan activates on this same profile — download the app and sign in with it to use your agent.</p>
+<button class="plan" onclick="buyPlan('pro')">Pro — $1 for 3 days, then $29/mo</button>
+<button class="plan" onclick="buyPlan('plus')">Plus — $1 for 3 days, then $59/mo</button>
+<button class="plan" onclick="buyPlan('max')">Max — $5 for 3 days, then $100/mo</button>
+<p class="muted"><a href="/download/">Download the app</a> · <a href="/login/?next=plans">Log in</a></p><p id="msg" class="muted"></p></main>
+<script src="/account.js"></script><script>async function buyPlan(p){msg.textContent="Opening secure checkout…";try{await buy(p)}catch(e){msg.textContent=e.message}}</script></body></html>

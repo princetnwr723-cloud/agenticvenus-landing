@@ -1,0 +1,9 @@
+{
+  "name": "agenticvenus-landing",
+  "compatibility_date": "2025-12-24",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

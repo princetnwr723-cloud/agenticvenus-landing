@@ -1,0 +1,9 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Log in — AgenticVenus</title><link rel="icon" href="/logo.png">
+<style>body{font-family:system-ui,sans-serif;background:#0a0a0b;color:#fff;margin:0;display:grid;place-items:center;min-height:100vh;padding:24px;box-sizing:border-box}
+.card{max-width:440px;width:100%;background:#17171c;border:1px solid #2a2a33;border-radius:20px;padding:28px}img{width:56px;border-radius:14px}
+input,button{width:100%;padding:13px;border-radius:12px;border:1px solid #333;background:#101014;color:#fff;margin:7px 0;box-sizing:border-box}
+button{background:#fff;color:#000;font-weight:700;cursor:pointer}.muted{color:#aaa;line-height:1.5}a{color:#7dd3fc}.plan{text-align:left}</style></head>
+<body><main class="card"><img src="/logo.png" alt=""><h1>Log in</h1><p class="muted">Your profile is created here. The agent does not run on this website — to use AgenticVenus, download the app and sign in with this same profile.</p><input id="email" type="email" placeholder="Email"><input id="password" type="password" placeholder="Password">
+<button id="go">Log in</button><p class="muted">New here? <a href="/signup/">Create your profile</a></p><p id="msg" class="muted"></p></main>
+<script src="/account.js"></script><script>go.onclick=async()=>{msg.textContent="Logging in…";try{await auth("login",email.value,password.value);location.href=new URLSearchParams(location.search).get("next")==="plans"?"/plans/":"/profile/"}catch(e){msg.textContent=e.message}}</script></body></html>

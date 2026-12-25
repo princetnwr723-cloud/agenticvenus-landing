@@ -1,0 +1,10 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/download/*.apk
+  Content-Type: application/vnd.android.package-archive
+/download/*.zip
+  Content-Type: application/zip
+  Content-Disposition: attachment
+/download/*.apk
+  Content-Disposition: attachment
